@@ -1,0 +1,76 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+nav ul li{
+    display: inline-block;
+    font-size: large;
+    font-weight: 500;
+    margin-right: 25px;
+   
+}
+nav ul{
+    margin-right: 130px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+body{
+    background: #0c1022;
+}
+
+nav label{
+    color: white;
+}
+
+nav ul li a.h,
+nav ul li a:hover{
+    background: linear-gradient(45deg, #f06, #3cf);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+
+nav label{
+    font-weight: 700;
+    font-size: 25px;
+    margin-left:130px;
+}
+
+main{
+    margin-top: 10%;
+    display: flex;
+}
+
+main .hi .h1{
+    font-size: 60px;
+    color: white;
+    font-weight: 700;
+}
+
+main .hi .h3{
+    font-size: 30px;
+    color: white;
+    font-weight: 700;
+}
+
+main .hi .loren .pic img{
+    display: flex;
+    float: right;
+    width: 10px;
+    height: 20px;
+}
+
+

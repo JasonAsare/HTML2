@@ -1,0 +1,378 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Montserrat',sans-serif;
+}
+
+header img{
+    width: 60px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.fir{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-left: 65px;
+}
+
+.sec{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-right: 65px;
+}
+
+.fir input{
+    width: 280px;
+    height: 40px;
+    border-radius: 20px;
+    border: 3px solid #a45ee5;
+}
+
+.sec nav a{
+    font-size: 17px;
+    text-decoration: none;
+    margin-right: 30px;
+    font-weight: 600;
+}
+
+.sec button{
+    height: 40px;
+    width: 150px;
+    border-radius: 7px;
+    border: 3px solid #a45ee5;
+    background: linear-gradient(45deg, #60a5fa, #a45ee5,  #e51ad3 );
+    color:  #e4c1f0;
+    font-weight: 600;
+}
+
+nav .line{
+    color: rgba(0, 0, 0, 0.418);
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.hero {
+    padding-left: 65px;
+    padding-right: 65px;
+}
+
+.hero img{
+    width: 100%;
+    height: 500px;
+    border-radius: 7px;
+    position: relative;
+}
+
+.hero-cont{
+    position: absolute;
+    top: 60%;
+    left: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-cont span{
+    font-size: 40px;
+    font-weight: 600;
+    color: #e4c1f0;
+}
+
+.hero-cont button{
+    height: 40px;
+    width: 150px;
+    border-radius: 7px;
+    border: 3px solid #a45ee5;
+    background: linear-gradient(45deg, #60a5fa, #a45ee5,  #e51ad3 );
+    color:  #e4c1f0;
+    font-weight: 600;
+}
+
+.sec nav .a{
+    color: #1d0556;
+}
+
+.mp-cont{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pic{
+    display: flex;
+    flex-direction: column;
+}
+
+.mp-cont .arr{
+    width: 60px;
+    height: 60px;
+}
+
+.mp{
+    background: linear-gradient(45deg, #60a5fa, #a45ee5,  #e51ad3 );
+    margin-top: 60px;
+    padding-bottom: 20px;
+}
+
+.mp label{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 70px;
+    padding-top: 60px;
+    font-size: 40px;
+    font-weight: 600;
+    color: #e4c1f0;
+}
+
+.pic img{
+    width: 550px;
+    height: 300px;
+}
+
+.pic span{
+    color: #1d0556;
+    display: flex;
+    padding-top: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+button img{
+    width: 35px;
+    padding-left: 10px;
+}
+
+.sec button{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.news{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    padding-left: 120px;
+    padding-right: 120px;
+    align-items: center;
+}
+
+.news-cont p{
+    max-width: 450px;
+    min-width: 400px;
+    color: #1d0556;
+}
+
+.news-cont label{
+    font-weight: 500;
+    font-size: 40px;
+    color: #e51ad3;
+}
+
+.new-cont2 input{
+    width: 260px;
+    height: 40px;
+    border-radius: 7px;
+    border: 3px solid #a45ee5;
+}
+
+.new-cont2 button{
+    height: 40px;
+    width: 150px;
+    border-radius: 7px;
+    border: 3px solid #a45ee5;
+    background: linear-gradient(45deg, #60a5fa, #a45ee5,  #e51ad3 );
+    color:  #e4c1f0;
+    font-weight: 600;
+}
+
+.pro .nztx{
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    padding-right: 30px;
+}
+
+.pro{
+    background: linear-gradient(45deg, #60a5fa, #a45ee5, #e51ad3 );
+    margin-top: 50px;
+    padding-top: 80px;
+    padding-left: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.pro span{
+    color: #1d0556;
+    display: flex;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.pros{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.pros img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.pros1{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 60px;
+}
+
+.pros2{
+    display: flex;
+    padding-bottom: 60px;
+}
+
+.tp{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.abs{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+    margin-left: 65px;
+    margin-right: 65px;
+    padding-bottom: 30px;
+    border-radius: 10px;
+}
+
+.abs .abs-lor p{
+    max-width: 840px;
+    display: flex;
+    align-items: center;
+    color: #1d0556;
+    padding-top: 15px;
+}
+
+.abs label{
+    font-weight: 500;
+    font-size: 40px;
+    color: #e51ad3;
+    padding-top: 20px;
+}
+
+footer{
+    margin-top: 100px;
+    background: linear-gradient(45deg, #60a5fa, #a45ee5, #e51ad3 );
+    max-height: 500px;
+    padding-top: 40px;
+}
+
+footer iframe{
+    width: 300px;
+    height: 300px;
+}
+
+.map{
+    display: flex;
+    flex-direction: column;
+    color: #1d0556;
+}
+
+.map span{
+    padding-top: 20px;
+}
+
+.nav, .hero, .mp, .news, .pro, .abs, footer {
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeInUp 1s forwards;
+}
+
+.nav { animation-delay: 0.2s; }
+.hero { animation-delay: 0.4s; }
+.mp { animation-delay: 0.6s; }
+.news { animation-delay: 0.8s; }
+.pro { animation-delay: 1s; }
+.abs { animation-delay: 1.2s; }
+footer { animation-delay: 1.4s; }
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-cont span, .hero-cont button {
+    animation: slideIn 1s ease forwards;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.pic, .pros img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pic:hover, .pros img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.sec nav a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.sec nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: #a45ee5;
+    transition: width 0.3s ease;
+}
+
+.sec nav a:hover::after {
+    width: 100%;
+}
+
+.news-cont label, .abs label {
+    animation: popIn 1s ease forwards;
+}
+
+@keyframes popIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

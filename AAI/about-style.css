@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+VN:wght@100..400&display=swap');
+    * {  
+   margin: 0;
+    font-family: 'montserrat';
+}
+nav {
+    background-color: #6A0DAD;
+    margin-left:0%;
+    
+}
+nav a{
+    padding: 17px;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 20%;
+}
+nav img {
+    width: 50px;
+    background-color: aqua;
+}
+.hero img {
+    width: 1475px;
+    height: 600px;
+    position: relative;
+    background-size: cover;
+}
+.text {
+    position: relative;
+    margin-top: -20%;
+    margin-left: 5%;
+}
+.hero h2 {
+    font-size: 60px;
+}
+.hero p {
+    font-size: 20px;
+}
+
+.mis {
+    margin-top: 40%;
+}
+.mis p{
+    font-size: 25px;
+}
+.mis h1 {
+    text-align: center;
+}
+.cv {
+    background-color: #E34234;
+    margin-top: 25%;
+}
+.cv img {
+    border-radius: 45px;
+    width: 100px;
+    margin-left: 45%;
+}
+.cv p {
+    font-size: 20px;
+}
+.cv h1 {
+    text-align: center;
+}
+.his h1 {
+    text-align: center;
+    margin-top: 10%;
+}
+.seven {
+    display: flex;
+}
+.history {
+    margin-left: 20%;
+    margin-top: 5%;
+}
+.seven img {
+    width: 100px;
+}
+.thirteen img {
+    width: 100px;
+}
+.tday img {
+    width: 100px;
+    padding: 20px;
+}
+.aff {
+    text-align: center;
+    margin-top: 14%;
+    text-decoration: underline;
+    color:#6A0DAD;
+}
+.church {
+    margin-left: 30%;
+    margin-top: -15%
+}
+.reveal {
+    margin-top: 10%;
+}
+.gnas {
+    margin-left: 60%;
+    margin-top: -20%;
+}
+.nib {
+    margin-top: 15%;
+}
+.pca {
+    margin-top: -20%;
+    margin-left: 40%;
+}
+.church img {
+    border-radius: 20px;
+}
+footer p {
+    font-size: 20px;
+}
+footer {
+    margin-top: 20%;
+    background-color: rgb(182, 12, 12);
+    justify-content: space-around;
+}
+.end {
+    margin-left: 30%;
+}
